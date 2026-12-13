@@ -16,5 +16,4 @@ La répartition des responsabilités est documentée dans le livrable 1,
 section 10, et dans le rapport final, section « Équipe et références ».
 
 Le fichier `SnowRide/src/snowride/Main.java` assemble la vue console, le contrôleur
-et le chargeur du domaine. L’exécution nécessite les modules Java correspondants
-de l’équipe.
+et le chargeur du domaine.
